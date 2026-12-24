@@ -2,7 +2,7 @@
 
 Gemini 3 Pro 是 Google 这一代里质量最靠前的一档：长上下文、多模态理解、复杂推理都在线。问题是国内调不动——官方端点需要海外网络，Google Cloud 项目和结算又得绑境外卡。
 
-Token173（https://token173.net）把 Gemini 3 Pro 放在国内节点上，OpenAI 兼容格式，改 `base_url` 就能跑。Gemini 3.8 Flash 也在同一个 Key 里，快慢两档随你切。
+Token173（<https://token173.net>）把 Gemini 3 Pro 放在国内节点上，OpenAI 兼容格式，改 `base_url` 就能跑。Gemini 3.8 Flash 也在同一个 Key 里，快慢两档随你切。
 
 ## 模型
 
@@ -104,7 +104,7 @@ Pro 的单价是 Flash 的好几倍，别默认全上 Pro。
 
 ## 相关
 
-- 文档站：https://docs.token173.net
+- 文档站：<https://docs.token173.net>
 - Gemini 全系：[gemini-api](https://github.com/Token173/gemini-api)
 - Claude 专题：[claude-api](https://github.com/Token173/claude-api)
 - 图像生成：[Nano-Banana-api](https://github.com/Token173/Nano-Banana-api)
